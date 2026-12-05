@@ -1,0 +1,20 @@
+{
+  "name": "ovh",
+  "package": "ovh",
+  "version": "1.0.0",
+  "title": "مكتبة ovh — مكتبة ovh للغة APL للغة APL",
+  "description": "مكتبة ovh للغة APL. كلمات عربية للغة APL تلف حزمة ovh.",
+  "entry": "ovh_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ovh"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ovh"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ovh"
+}
