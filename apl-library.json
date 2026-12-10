@@ -3,7 +3,7 @@
  "package": "ovh",
  "version": "1.0.0",
  "title": "مكتبة ovh للغة APL",
- "description": "مكتبة ovh للغة APL. كلمات عربية للغة APL تلف حزمة ovh.",
+ "description": "استدعاء واجهات OVHcloud بأسماء عربية: الإعدادات والمفاتيح والمصادقة.",
  "entry": "ovh_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
